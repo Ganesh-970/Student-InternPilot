@@ -47,7 +47,7 @@ export async function politeFetchJson<T>(
       const res = await fetch(url, {
         headers: {
           Accept: "application/json",
-          "User-Agent": "Study-InternPilot/1.0 (+official-ats-aggregator; polite-bot)",
+          "User-Agent": "Student-InternPilot/1.0 (+official-ats-aggregator; polite-bot)",
         },
         signal: AbortSignal.timeout(timeoutMs),
       });

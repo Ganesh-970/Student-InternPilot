@@ -2,7 +2,7 @@ import { runIngestionPipeline } from "./ingest-core";
 
 async function main() {
   const companyArg = process.argv.find((a) => a.startsWith("--company="))?.split("=")[1];
-  console.log(`[Study-InternPilot] Starting official ATS ingestion${companyArg ? ` for ${companyArg}` : ""}...`);
+  console.log(`[Student-InternPilot] Starting official ATS ingestion${companyArg ? ` for ${companyArg}` : ""}...`);
   const summary = await runIngestionPipeline({ companySlug: companyArg });
   console.log(
     JSON.stringify(
@@ -21,6 +21,6 @@ async function main() {
 }
 
 main().catch((err) => {
-  console.error("[Study-InternPilot] Ingestion error:", err);
+  console.error("[Student-InternPilot] Ingestion error:", err);
   process.exit(1);
 });

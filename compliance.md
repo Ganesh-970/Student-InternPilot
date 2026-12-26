@@ -1,6 +1,6 @@
 # Compliance & Legal Guardrails (`compliance.md`)
 
-Study-InternPilot tracks **74 internship sources** across India and global public ATS platforms. Nothing is silently dropped — every source has an explicit adapter file in `sources/` and is reported in `GET /api/sources` with its exact technical & legal status.
+Study-InternPilot tracks **74 internship sources** across India and enforces a strict **India-only** runtime display filter (`src/lib/countries.ts`). Nothing is silently dropped — every source has an explicit adapter file in `sources/` and is reported in `GET /api/sources` with its exact technical & legal status.
 
 ## Policy Rules
 1. **No unauthorized scraping:** Sources that forbid automated scraping in `robots.txt` or Terms of Service (e.g., LinkedIn, Naukri, Indeed, Internshala, Foundit, etc.) are implemented as `enabled: false` (`status: "unavailable"`) stubs unless accessed via a licensed API token you explicitly supply.

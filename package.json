@@ -1,6 +1,12 @@
 {
-  "name": "study-internpilot",
+  "name": "student-internpilot",
   "version": "1.0.0",
+  "description": "India-only official internship portal unifying live direct-apply ATS jobs with 90 IIT/IISc/NIT/IIIT/IISER/IIM/Govt/Workshop programs in INR.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ganesh-970/Student-InternPilot.git"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",

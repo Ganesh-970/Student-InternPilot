@@ -2,11 +2,11 @@
 // Rename the entire application by changing APP_NAME here.
 
 export const APP_CONFIG = {
-  APP_NAME: "Study-InternPilot",
+  APP_NAME: "Student-InternPilot",
   SHORT_NAME: "InternPilot",
-  TAGLINE: "Find internships that actually match YOU",
+  TAGLINE: "India-only official internships & premier academic programs",
   DESCRIPTION:
-    "AI-powered live internship aggregator pulling exclusively from companies' official career sites (Greenhouse, Lever, Ashby, SmartRecruiters) with transparent /5 resume matching.",
+    "India-only official internship portal unifying live direct-apply ATS jobs (Greenhouse, Lever, Ashby, SmartRecruiters) with 90 IIT, IISc, NIT, IIIT, IISER, IIM, Govt & Workshop programs in INR.",
   DEFAULT_LOCALE: "en",
   REMEMBER_ME_DAYS: 30,
   STANDARD_SESSION_DAYS: 7,
@@ -51,7 +51,7 @@ export const APPLICATION_STAGES = [
   { id: "saved", label: "Saved", color: "from-slate-400 to-slate-500", badge: "bg-slate-500/15 text-slate-300 border-slate-500/30" },
   { id: "applied", label: "Applied", color: "from-rose-400 to-rose-600", badge: "bg-rose-500/15 text-rose-300 border-rose-500/30" },
   { id: "assessment", label: "Assessment", color: "from-rose-400 to-rose-500", badge: "bg-rose-500/15 text-rose-300 border-rose-500/30" },
-  { id: "interview", label: "Interview", color: "from-red-400 to-purple-500", badge: "bg-red-500/15 text-red-300 border-red-500/30" },
+  { id: "interview", label: "Interview", color: "from-amber-400 to-rose-500", badge: "bg-amber-500/15 text-amber-300 border-amber-500/30" },
   { id: "offer", label: "Offer", color: "from-emerald-400 to-teal-500", badge: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30" },
   { id: "rejected", label: "Rejected", color: "from-rose-400 to-rose-600", badge: "bg-rose-500/15 text-rose-300 border-rose-500/30" },
 ] as const;

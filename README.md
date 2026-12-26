@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./docs/preview.png" alt="Student-InternPilot — India-Only Official Internships Banner" width="100%" />
+![Student-InternPilot — India-Only Official Internships Banner](https://raw.githubusercontent.com/Ganesh-970/Student-InternPilot/main/docs/preview.png)
 
 # Student-InternPilot
 
@@ -18,9 +18,7 @@
 
 ## 🎬 20-Second Animated Walkthrough
 
-<p align="center">
-  <img src="./docs/demo.gif" alt="Student-InternPilot 20-second animated walkthrough" width="100%" />
-</p>
+![Student-InternPilot 20-second animated walkthrough](https://raw.githubusercontent.com/Ganesh-970/Student-InternPilot/main/docs/demo.gif)
 
 > 📥 Prefer full 1280×720 HD video? Download or watch [**`docs/demo.mp4`**](./docs/demo.mp4) (`20 seconds • 30fps • H.264`).
 

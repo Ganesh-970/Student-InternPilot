@@ -9,7 +9,7 @@ async function main() {
   const allFetched = fetchedChunks.flat();
   const deduped = deduplicateInternships(allFetched);
 
-  console.log("=== Study-InternPilot 74-Source Sync Dashboard ===");
+  console.log("=== Student-InternPilot 74-Source Sync Dashboard ===");
   console.log(`Total sources registered: ${ALL_SOURCE_ADAPTERS.length}`);
   console.log(`Active adapters:          ${activeAdapters.length}`);
   console.log(`Unavailable/stub sources: ${ALL_SOURCE_ADAPTERS.length - activeAdapters.length}`);

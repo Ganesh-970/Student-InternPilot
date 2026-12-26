@@ -93,7 +93,7 @@ export async function POST(req: Request) {
       db.notifications.push({
         id: `notif_${crypto.randomUUID()}`,
         user_id: userId,
-        title: "Welcome to Study-InternPilot!",
+        title: "Welcome to Student-InternPilot!",
         body: "Complete your profile and upload a resume to unlock your personalized Top Picks.",
         type: "system",
         href: "/onboarding",

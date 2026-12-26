@@ -150,7 +150,7 @@ export default function SavedAndAlertsPage() {
     const ics = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//Study-InternPilot//Deadlines//EN",
+      "PRODID:-//Student-InternPilot//Deadlines//EN",
       ...events,
       "END:VCALENDAR",
     ].join("\r\n");
