@@ -1,0 +1,19 @@
+{
+  "target_companies_india": [
+    "Infosys", "Wipro", "TCS", "HCLTech", "Capgemini", "Accenture India", "Cognizant",
+    "Tech Mahindra", "LTIMindtree", "Mphasis", "Swiggy", "Zomato", "PhonePe", "CRED",
+    "Razorpay", "Zepto", "Flipkart", "Amazon India", "Microsoft India", "Google India",
+    "Meesho", "Paytm", "Ola", "Uber India", "Freshworks", "Zoho", "Groww", "Zerodha",
+    "Dream11", "Nykaa", "Myntra", "BigBasket", "Delhivery", "Unacademy", "Byju's",
+    "Vedantu", "PhysicsWallah", "ShareChat", "Dailyhunt", "OYO", "MakeMyTrip",
+    "PolicyBazaar", "Cars24", "Urban Company", "Dunzo", "Blinkit"
+  ],
+  "schedules": {
+    "government_daily": "0 4 * * *",
+    "ats_and_boards_6h": "0 */6 * * *",
+    "general_boards_12h": "0 */12 * * *",
+    "live_ats_auto_sync_30m": "*/30 * * * *"
+  },
+  "fuzzy_dedupe_threshold": 0.88,
+  "default_expiry_days": 30
+}

@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+build/
+
+# TypeScript incremental info
+*.tsbuildinfo
+
+# Local runtime database (NEVER commit local user accounts, sessions, or emails!)
+/data/app-db.json
+/data/app-db.json.tmp
+/data/*.db
+/data/*.sqlite*
+/data/uploads/
+/data/kaggle-aicte.csv
+
+# Environment variables & secrets (keep .env.example only)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+*.pem
+*.key
+
+# Testing & reports
+/coverage/
+/test-results/
+/playwright-report/
+/blob-report/
+
+# Logs & OS junk
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Scratch / temporary files
+/scratch/
+/tmp/
